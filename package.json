@@ -1,0 +1,11 @@
+{
+  "name": "le-qg-discord-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord pour Le QG",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "discord.js": "^14.0.0",
+    "dotenv": "^16.0.0"
+  }
+}
